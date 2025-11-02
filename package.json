@@ -1,0 +1,23 @@
+{
+  "name": "forbrightbank",
+  "version": "1.0.0",
+  "description": "Onboarding proxy server for ForbrightBank that validates and forwards user data to downstream services",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "onboarding",
+    "proxy",
+    "express",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "pino": "^10.1.0"
+  }
+}
